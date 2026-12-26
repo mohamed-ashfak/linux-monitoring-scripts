@@ -1,5 +1,9 @@
 # Linux System Monitoring Scripts
 
+## Architecture
+
+[![linux-monitoring-scripts architecture diagram](https://gitdiagram.com/mohamed-ashfak/linux-monitoring-scripts/diagram.png)](https://gitdiagram.com/mohamed-ashfak/linux-monitoring-scripts)
+
 A personal learning/portfolio project by **Mohamed Ashfak** (Sharjah, UAE),
 built with AI assistance to practise Linux administration and Bash scripting.
 These are practice scripts, not tools from an employer production environment.
